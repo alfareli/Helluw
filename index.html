@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Helluw</title>
+    <link rel="shortcut icon"
+    href="Screenshot 2025-12-09 202441.png">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+<style>
+    html {
+            scroll-behavior: smooth;
+        }
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black; 
+    font-family: "Roboto", sans-serif;
+}
+
+.main-container {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2, h3, h4, h5, h6, strong {
+    color: rgb(255, 255, 255); 
+}
+
+p, span, label, input, textarea, li {
+    color: #DDDDDD; 
+    font-size: 1rem;
+    line-height: 1.6rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 2rem 0;
+}
+
+.logo img {
+    width: 80px; 
+    height: auto;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+}
+
+.nav ul li a {
+    color: #FFD700;
+    font-size: 18px;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 0; /* Padding agar tidak mepet header */
+    height: 60vh; /* Agar konten mengambil sebagian besar tinggi layar */
+}
+
+.hero-left {
+    width: 45%; /* Ruang untuk Teks */
+}
+
+/* Penataan Khusus Teks di Hero */
+.hero-left h3 {
+    color: #DDDDDD; /* Warna abu-abu untuk "Hello it's" */
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.hero-left h1 {
+    color: white; /* Judul "Helluw" */
+    font-size: 3rem; 
+    margin-bottom: 20px;
+}
+
+/* --- GRID GAMBAR (HERO-RIGHT) --- */
+.hero-right {
+    display: flex; /* Menyusun Gambar Horizontal */
+    gap: 25px; /* Jarak antar lingkaran gambar */
+    align-items: center;
+}
+
+.produk img {
+    /* Mengatur Ukuran dan Lingkaran */
+    width: 170px; 
+    height: 170px; 
+    border-radius: 50%; 
+    object-fit: cover; /* Agar gambar tidak penyok saat di-crop */
+    
+    /* Bingkai */
+    border: 5px solid rgba(255, 255, 255, 0.4); /* Bingkai putih transparan */
+    filter: brightness(80%); /* Sedikit meredupkan agar sesuai mood hitam */
+}
+
+
+.isi {
+    /* Hapus Flexbox yang memaksa satu baris */
+    display: grid; 
+    
+    /* KUNCI UTAMA: Grid dengan Auto-Fit */
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+    
+    /* Jarak antara item (horizontal dan vertikal) */
+    gap: 40px; 
+    
+    /* Atur padding agar tidak mepet tepi layar */
+    padding: 100px; 
+}
+.kal1, 
+.kal2, 
+.kal3 {
+    /* Menggunakan flex-shrink: 0 memastikan item tidak akan mengecil */
+    flex-shrink: 0; 
+    
+    /* Tentukan lebar produk item agar semuanya seragam, misal 400px */
+    width: 450px; 
+}
+.Katalog h1 {
+    font-size: 3rem; 
+    margin-bottom: 20px;
+}
+
+.tulisan h1{
+display: flex;
+  justify-content: center; /* Menengahkan horizontal */
+  align-items: center;    /* Menengahkan vertikal */
+  height: 200px;
+}
+
+.product-details {
+    /* Opsi 1: Menggunakan Flexbox untuk kontrol vertikal yang lebih baik */
+    display: flex;
+    flex-direction: column; /* Menyusun item (h2, p, h3) dari atas ke bawah */
+    gap: 5px; /* Memberi sedikit jarak vertikal antar tulisan */
+}
+
+
+/* Penataan Tambahan */
+.kal1 img {
+    width: 250px;
+    height: auto;
+    border-radius: 15%;
+    object-fit: cover;
+}
+
+.detail h2 {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.detail p {
+    color: #AAAAAA;
+}
+
+.detail h3 {
+    font-weight: bold;
+    color: #FFD700;
+}
+
+/* Penataan Tambahan */
+.kal3 img {
+    width: 250px;
+    height: auto;
+    border-radius: 15%;
+    object-fit: cover;
+}
+
+.detail h2 {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.detail p {
+    color: #AAAAAA;
+}
+
+.detail h3 {
+    font-weight: bold;
+    color: #FFD700;
+}
+
+.kal2 img {
+    width: 250px;
+    height: auto;
+    border-radius: 15%;
+    object-fit: cover;
+}
+
+.detail h2 {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.detail p {
+    color: #AAAAAA;
+}
+
+.detail h3 {
+    font-weight: bold;
+    color: #FFD700;
+}
+
+
+.Contact h1{
+      width: 170px; /* Lebar harus ditetapkan */
+  margin-left: auto;
+  margin-right: auto;
+  /* Bisa disingkat: margin: 0 auto; */
+}
+
+.btn-instagram {
+    /* Dasar */
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+    /* Warna */
+    background-color: #e2dec9; /* Emas */
+    color: #1a1a1a; /* Teks hitam pekat */
+    border: 2px solid #bebdb8;
+}
+
+.btn-instagram:hover {
+    background-color: #DAB700; /* Emas sedikit lebih gelap saat dihover */
+    color: #000000;
+    transform: translateY(-2px); /* Efek angkat sedikit */
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.4); /* Shadow emas */
+}
+
+.btn-wa {
+    /* Dasar */
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+    /* Warna */
+    background-color: #e2dec9; /* Emas */
+    color: #1a1a1a; /* Teks hitam pekat */
+    border: 2px solid #bebdb8;
+}
+
+.btn-wa:hover {
+    background-color: #DAB700; /* Emas sedikit lebih gelap saat dihover */
+    color: #000000;
+    transform: translateY(-2px); /* Efek angkat sedikit */
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.4); /* Shadow emas */
+}
+
+.btn-tiktok {
+    /* Dasar */
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+    /* Warna */
+    background-color: #e2dec9; /* Emas */
+    color: #1a1a1a; /* Teks hitam pekat */
+    border: 2px solid #bebdb8;
+}
+
+.btn-tiktok:hover {
+    background-color: #DAB700; /* Emas sedikit lebih gelap saat dihover */
+    color: #000000;
+    transform: translateY(-2px); /* Efek angkat sedikit */
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.4); /* Shadow emas */
+}
+</style>
+    <div class="main-container">
+        <nav class="nav">
+            <div class="logo">
+                <img src="Screenshot 2025-12-09 202441.png" alt="Logo Helluw"> 
+            </div>
+            <ul>
+                <li><a href="#i">Contact</a></li>
+                <li><a href="#p">katalog</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero-section">
+            
+            <div class="hero-left">
+                <h3>Hello it's</h3> 
+                <h1>Helluw</h1>
+                <p>Helluw brings a minimalist touch to everyday style with soft, breathable pashmina designed for all-day comfort. Crafted from lightweight, cooling fabric, Helluw offers effortless elegance in every moment. Simple, clean, and easy to pair — Helluw is made to make you feel comfortably confident.</p>
+            </div>
+
+            <div class="hero-right">
+                <div class="produk">
+                    <img src="WhatsApp Image 2025-11-05 at 00.37.53_b54077df.jpg" alt="Pashmina Hitam">
+                </div>
+                <div class="produk">
+                    <img src="WhatsApp Image 2025-11-05 at 00.37.54_dc058cde.jpg" alt="Pashmina Abu">
+                </div>
+                <div class="produk">
+                    <img src="Screenshot 2025-12-09 202719.png" alt="Pashmina Putih">
+                </div>
+            </div>
+
+        </section>
+        
+        </div>
+
+        <div id="p" class="katalog">
+            <div class="tulisan">
+                <h1>katalog</h1>
+            </div>
+
+            <div class="isi">
+
+                <div class="kal1">
+                    <img src="WhatsApp Image 2025-11-05 at 00.37.53_b54077df.jpg" alt="">
+
+                    <div class="detail">
+                    <h2>nama produk</h2>
+                    <p>detail produk</p>
+                    <h3>harga</h3>
+                    </div>
+                </div>
+
+                <div class="kal2">
+                    <img src="WhatsApp Image 2025-11-05 at 00.37.53_b54077df.jpg" alt="">
+
+                    <div class="detail">
+                    <h2>nama produk</h2>
+                    <p>detail produk</p>
+                    <h3>harga</h3>
+                    </div>
+                </div>
+
+                <div class="kal3">
+                    <img src="WhatsApp Image 2025-11-05 at 00.37.53_b54077df.jpg" alt="">
+
+                    <div class="detail">
+                    <h2>nama produk</h2>
+                    <p>detail produk</p>
+                    <h3>harga</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="i" class="Contact">
+            <h1>Contact</h1>
+            <div class="isi">
+
+                <div class="ig">
+                    <a href="https://www.instagram.com/heluw.official?igsh=MW8zczJ2eGswOGdibQ==" target="_blank" class="btn-instagram">
+                    Instagram</a>
+                </div>
+
+                <div class="wa">
+                    <a href="#" target="_blank" class="btn-wa">
+                    WhatsApp
+                    </a>
+                </div>
+
+                <div class="tiktok">
+                  <a href="https://www.tiktok.com/@heluw.official?_t=ZS-8wBbzAsaUK1&_r=1&fbclid=PAT01DUAOl7QJleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacY1fLmllVjkB3Hh5DSfgJSQX4H8z-Oz8JoUd69D4u_XDmrI4WwyQVQGGvvVQ_aem_6K8EWJhXCeDPzfFWIeVW5g" target="_blank" class="btn-tiktok">
+                  Tiktok
+                  </a>
+                </div>
+
+            </div>
+        </div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
